@@ -98,6 +98,33 @@ export const projects = [
   },
 ];
 
+export const certificates = [
+  {
+    title: "Java Training Certificate",
+    issuer: "Complete Java Classes (CJC), Pune",
+    detail: "Java Programming (Core + Advance + Angular), Jul 2023 - Feb 2024",
+    date: "Issued 17 Mar 2024",
+    file: "certificates/java-training-cjc.pdf",
+    image: "certificates/java-training-cjc.png",
+  },
+  {
+    title: "Java (Basic)",
+    issuer: "HackerRank",
+    detail: "Skill certification test passed",
+    date: "Earned 24 Nov 2026",
+    file: "certificates/hackerrank-java-basic.pdf",
+    image: "certificates/hackerrank-java-basic.png",
+  },
+  {
+    title: "SQL (Advanced)",
+    issuer: "HackerRank",
+    detail: "Skill certification test passed",
+    date: "Earned 29 Nov 2026",
+    file: "certificates/hackerrank-sql-advanced.pdf",
+    image: "certificates/hackerrank-sql-advanced.png",
+  },
+];
+
 export const education = [
   "M.Sc Mathematics (2023) - Sant Gadge Baba Amravati University",
   "B.Sc Mathematics (2021) - Sant Gadge Baba Amravati University",

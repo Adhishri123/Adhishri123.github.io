@@ -5,6 +5,7 @@ import About from "./components/About.jsx";
 import Skills from "./components/Skills.jsx";
 import Encryption from "./components/Encryption.jsx";
 import Projects from "./components/Projects.jsx";
+import Certificates from "./components/Certificates.jsx";
 import Education from "./components/Education.jsx";
 import Footer from "./components/Footer.jsx";
 
@@ -20,6 +21,7 @@ export default function App() {
           <Skills />
           <Encryption />
           <Projects />
+          <Certificates />
           <Education />
         </div>
       </main>
