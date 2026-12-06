@@ -38,7 +38,7 @@ export default function Encryption() {
       </div>
 
       <div className="absolute z-[20] bottom-[10px] px-[5px]">
-        <div className="cursive text-[20px] font-medium text-center text-gray-300">
+        <div className="text-[18px] font-medium text-center text-gray-300">
           Secure APIs with Spring Security, JWT and Keycloak
         </div>
       </div>

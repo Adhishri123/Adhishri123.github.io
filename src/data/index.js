@@ -15,9 +15,9 @@ export const profile = {
   tagline: "Full Stack Developer Portfolio",
   location: "Pune, Maharashtra, India",
   heroText:
-    "Software Engineer with 2.5+ years of experience building secure, scalable full stack web and mobile applications using Java, Spring Boot, microservices and React.",
+    "Software Engineer with 3 years of experience building secure, scalable full stack web and mobile applications using Java, Spring Boot, microservices and React.",
   about: [
-    "I am a Software Engineer at Config Server LLP, Pune, with 2.5+ years of experience designing and building full stack web and mobile applications. I enjoy turning real business needs into reliable, easy-to-use products.",
+    "I am a Software Engineer at Config Server LLP, Pune, with 3 years of experience designing and building full stack web and mobile applications. I enjoy turning real business needs into reliable, easy-to-use products.",
     "I work across the whole stack: REST APIs and microservices with Java and Spring Boot, data storage with MySQL and Hibernate, secure login with Spring Security, JWT and Keycloak, and responsive interfaces with React, Angular and React Native (Expo).",
     "At Config Server LLP I have worked on three products: Officers-Pro, an officer management platform with an admin panel and an officer app; an AI-powered HR assistant with a mobile app; and an E-learning platform with role-based access. I care about clean code, accessible and responsive design, and steady delivery in Agile teams using Git and Jira.",
     "I hold an M.Sc in Mathematics and completed Full Stack Java Development training, which gives me a strong problem-solving base. I am now looking to take on larger responsibility and build high-impact products.",
@@ -95,6 +95,33 @@ export const projects = [
     tags: ["Java", "Spring Boot", "React", "MySQL", "Spring Security"],
     gradient: "from-blue-700 via-violet-700 to-pink-600",
     link: "",
+  },
+];
+
+export const certificates = [
+  {
+    title: "Java Training Certificate",
+    issuer: "Complete Java Classes (CJC), Pune",
+    detail: "Java Programming (Core + Advance + Angular), Jul 2023 - Feb 2024",
+    date: "Issued 17 Mar 2024",
+    file: "certificates/java-training-cjc.pdf",
+    image: "certificates/java-training-cjc.png",
+  },
+  {
+    title: "Java (Basic)",
+    issuer: "HackerRank",
+    detail: "Skill certification test passed",
+    date: "Earned 24 Nov 2026",
+    file: "certificates/hackerrank-java-basic.pdf",
+    image: "certificates/hackerrank-java-basic.png",
+  },
+  {
+    title: "SQL (Advanced)",
+    issuer: "HackerRank",
+    detail: "Skill certification test passed",
+    date: "Earned 29 Nov 2026",
+    file: "certificates/hackerrank-sql-advanced.pdf",
+    image: "certificates/hackerrank-sql-advanced.png",
   },
 ];
 
